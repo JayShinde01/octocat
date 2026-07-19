@@ -1,64 +1,248 @@
-# 👋 Hi, I'm Jay Shinde  
+# Hi there 👋 I'm Jay Shinde
 
-🚀 A **Full Stack Developer** passionate about building scalable web apps, APIs, and real-world solutions.  
-🎯 Skilled in **Java + MERN + MySQL** with a focus on performance, clean design & problem-solving.  
-💡 I love combining **tech + creativity + AI** to craft impactful digital experiences.  
+<img align="right" width="350" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
----
+### Full Stack Java Developer | AI Engineer | Cloud Enthusiast
 
-## 🏆 About Me  
-- 🎓 B.Tech in Computer Science (2022–2026) @ **KBP College of Engineering, Satara**  
-- 💼 Former **Java Full Stack Intern @ Codegen Technologies** (Spring Boot + REST APIs + Security)  
-- 🌱 Currently exploring **AI agents, Microservices, and Scalable System Design**  
-- ⚡ Fun Fact: *Every bug is a puzzle — debugging is the art of storytelling!*  
+I build scalable backend systems, modern web applications, and AI-powered products using Java, Spring Boot, React, and Cloud technologies.
+
+I'm passionate about solving real-world problems through clean architecture, automation, and intelligent software.
 
 ---
 
-## 🧰 Skills & Tech Stack  
+## 🚀 About Me
 
-### 💻 Languages  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  
+🎓 B.Tech Computer Science Engineering (2022 – 2026)
+KBP College of Engineering, Satara
 
-### ⚙️ Frameworks & Libraries  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node-dot-js&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge) ![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=yellow) ![Ant Design](https://img.shields.io/badge/AntDesign-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)  
+💼 Former Java Full Stack Developer Intern at Codegen Technologies
 
-### 🗄️ Databases  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)  
+🏆 Smart India Hackathon Winner
 
-### 🧪 Tools & Platforms  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)  
+☁️ Passionate about Cloud Computing, DevOps, AI Agents & Distributed Systems
 
----
+🌱 Currently learning
 
-## 📂 Featured Projects  
+- Agentic AI
+- LLM Engineering
+- Kubernetes
+- Microservices
+- AWS
+- System Design
 
-🔹 [**CampusConnect**](https://nextstepcampusconnect.netlify.app/) – Student & Alumni Interview Platform  
-🔹 [**Inventory & Sales Management System**](https://ambika-spare-parts.netlify.app/) – Real-time inventory, customers, and invoicing  
-🔹 **BloodBridge** – Smart Blood Donation & Matching Platform (AI + Real-Time GPS + Notifications)  
-
----
-
-## 🏅 Achievements & Highlights  
-
-- 🥈 Runner-Up – Mini Project Competition (KBP College of Engineering)  
-- 🥈 2nd Place – IoT Project Competition  
-- 👨‍💻 Committee Member – **Training & Placement Cell** (coordinated recruitment drives)  
-- ⚡ Organizer – **Hacknovate Hackathon** (45+ teams, national-level)  
+💡 I enjoy turning ideas into production-ready software.
 
 ---
 
-## 📈 GitHub Stats  
+# 💻 Tech Stack
 
-![Jay’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=JayShinde01&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JayShinde01&layout=compact&theme=tokyonight)  
+### Languages
+
+- Java
+- JavaScript
+- SQL
+- Python
+- HTML
+- CSS
+
+### Backend
+
+- Spring Boot
+- Spring Security
+- Hibernate
+- Spring Data JPA
+- REST APIs
+- JWT Authentication
+- Maven
+
+### Frontend
+
+- React
+- Next.js
+- Tailwind CSS
+- Ant Design
+- Axios
+
+### Databases
+
+- MySQL
+- PostgreSQL
+- MongoDB
+- Firebase
+
+### AI
+
+- Spring AI
+- LangChain4j
+- Ollama
+- OpenAI APIs
+- Gemini APIs
+- Prompt Engineering
+- AI Agents
+- MCP
+
+### Cloud & DevOps
+
+- AWS EC2
+- ECS
+- ECR
+- ALB
+- Docker
+- GitHub Actions
+- Netlify
+- Render
+
+### Tools
+
+- Git
+- GitHub
+- Linux
+- VS Code
+- IntelliJ IDEA
+- Postman
+- Figma
 
 ---
 
-## 📫 Let’s Connect  
+# 🚀 Featured Projects
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jay554261@gmail.com)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jayshinde03)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=firefox-browser&logoColor=white)](https://github.com/JayShinde01)  
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JayShinde01)  
+## 🌾 Kissan Rakshak
+
+🏆 Smart India Hackathon Winning Project
+
+AI-powered agriculture platform helping farmers detect crop diseases using Machine Learning with Flutter & Firebase.
+
+Tech
+
+- Flutter
+- Firebase
+- TensorFlow
+- Firestore
 
 ---
+
+## 🎓 CampusConnect
+
+Interview preparation platform connecting students and alumni.
+
+Features
+
+- JWT Authentication
+- Resume Sharing
+- Mock Interviews
+- Student Community
+- Spring Security
+
+Tech
+
+React • Spring Boot • MySQL
+
+🔗 https://nextstepcampusconnect.netlify.app/
+
+---
+
+## 📦 Inventory & Sales Management
+
+Business management solution for inventory, billing and customer management.
+
+Features
+
+- Sales Analytics
+- Invoice Generation
+- Customer Management
+- Stock Tracking
+
+Tech
+
+React • Node.js • Express • MySQL
+
+🔗 https://ambika-spare-parts.netlify.app/
+
+---
+
+## 🩸 BloodBridge
+
+AI-powered blood donation platform with
+
+- Smart Matching
+- Real-time GPS
+- Emergency Alerts
+- Notification System
+
+Tech
+
+React • Spring Boot • Firebase
+
+---
+
+## 🤖 AI Chat Assistant
+
+Full-stack AI platform supporting
+
+- Multiple Chat Sessions
+- Streaming Responses
+- Google OAuth
+- File Uploads
+- PostgreSQL
+- FastAPI
+- Gemini APIs
+
+---
+
+## 🏆 Achievements
+
+🏆 Smart India Hackathon Winner
+
+🥈 Runner-Up — Mini Project Competition
+
+🥈 Second Place — IoT Project Competition
+
+👨‍💻 Training & Placement Cell Committee Member
+
+🚀 Organizer — Hacknovate National Hackathon
+
+---
+
+# 📊 GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=JayShinde01&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JayShinde01&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+[![Jay's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=JayShinde01&theme=tokyo-night)](https://github.com/JayShinde01)
+
+---
+
+# 🌎 Connect With Me
+
+📧 Email
+**jay554261@gmail.com**
+
+💼 LinkedIn
+
+https://linkedin.com/in/jayshinde03
+
+💻 GitHub
+
+https://github.com/JayShinde01
+
+🌐 Portfolio
+
+Coming Soon...
+
+---
+
+# 💭 Quote
+
+> "Code is not just written to work.
+> Great code is written to solve problems, scale gracefully, and inspire innovation."
+
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
